@@ -9,7 +9,7 @@
         <version>1.0-SNAPSHOT</version>
     </parent>
 
-    <artifactId>child-module</artifactId>
+    <artifactId>optional-module</artifactId>
 
     <dependencies>
         <dependency>
